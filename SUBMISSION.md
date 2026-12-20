@@ -7,7 +7,7 @@ Deadline: Dec 22, 2026 12:00 PM PT = **Dec 23, 2026 2:00 AM Bangladesh**. Submit
 **Category:** Apps for Software Teams
 **Repo:** https://github.com/killuazoldyck69-ops/shipguard-codegeist
 **Demo video:** upload demo/shipguard-demo.mp4 to YouTube (public, <5 min), paste link here: __________
-**Forge installation link:** from `forge install` / Developer Console sharing link: __________  ← REQUIRED, judges must install
+**Forge installation link: enable Sharing at https://developer.atlassian.com/console/myapps/626d02fa-e67d-47a5-b430-f2c67b02a095/manage/distribution then paste generated link. App ID: 626d02fa-e67d-47a5-b430-f2c67b02a095
 
 ## Inspiration
 Issues look ready until release day, when the missing owner, acceptance criteria, linked PR and due date turn into a late-night hunt. We wanted that risk visible inside the issue itself.
@@ -34,7 +34,7 @@ Teamwork Graph signals (linked Confluence/Bitbucket activity), sprint-level read
 Atlassian Forge, UI Kit, Jira REST API, JavaScript, Node.js
 
 ## Judge testing instructions
-1. Open the Forge installation link and install ShipGuard on a Jira Cloud site (free developer license works).
+1. Open the Forge installation link: enable Sharing at https://developer.atlassian.com/console/myapps/626d02fa-e67d-47a5-b430-f2c67b02a095/manage/distribution then paste generated link. App ID: 626d02fa-e67d-47a5-b430-f2c67b02a095
 2. Open any issue — find the ShipGuard panel on the right.
 3. Try a bare issue (low score, High risk) and a complete issue (high score).
 4. Click "Post checklist as comment" and see the checklist appear in the issue comments.
