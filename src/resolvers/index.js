@@ -1,6 +1,13 @@
-import Resolver from '@forge/resolver';
-import api, { route } from '@forge/api';
+import * as ResolverModule from '@forge/resolver';
+import * as apiModule from '@forge/api';
 import { scoreIssue } from '../lib.js';
+// Forge bundler ESM/CJS interop: default import can arrive as the CJS
+// namespace object ({default: Resolver}) instead of the class itself,
+// which crashed with "out_namespaceObject is not a constructor".
+// Unwrap defensively so both shapes work.
+const Resolver = ResolverModule.default?.default || ResolverModule.default || ResolverModule;
+const api = apiModule.default?.default || apiModule.default || apiModule;
+const route = apiModule.route || api.route;
 const resolver=new Resolver();
 resolver.define('getShipGuard', async ({context})=>{
   const key=context.extension.issue.key;
